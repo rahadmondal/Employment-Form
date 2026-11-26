@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>চাকুরীজীবি / উদ্যোক্তার তথ্য ফরম</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>চাকুরীজীবি / উদ্যোক্তার তথ্য</h1>
+  <p class="sub">তথ্য পূরণ করুন, তারপর নিচের বাটনে চাপ দিয়ে PDF ডাউনলোড করুন।</p>
+
+  <div class="card">
+    <h2>১. ব্যক্তিগত তথ্য</h2>
+    <div class="grid" id="g1"></div>
+  </div>
+  <div class="card">
+    <h2>২. প্রশিক্ষণ সংক্রান্ত তথ্য</h2>
+    <div class="grid" id="g2"></div>
+  </div>
+  <div class="card">
+    <h2>৩. চাকুরীজীবি / উদ্যোক্তার তথ্য</h2>
+    <div class="seg">
+      <button type="button" id="bJ" class="on">চাকুরীজীবি</button>
+      <button type="button" id="bE">উদ্যোক্তা</button>
+    </div>
+    <div class="grid" id="g3"></div>
+  </div>
+  <div class="card">
+    <h2>স্বাক্ষর অংশ</h2>
+    <div class="grid" id="g4"></div>
+    <div class="grid" id="sigs" style="margin-top:14px"></div>
+  </div>
+
+  <button class="btn" id="dl" type="button">PDF ডাউনলোড করুন</button>
+  <div class="msg" id="msg"></div>
+</div>
+
+<div id="sheet"></div>
+
+<script src="libs/html2canvas.min.js"></script>
+<script src="libs/jspdf.umd.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
